@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container">
+    <div class="mb-4 mt-5 mx-4 my-5 align-content-center">
+        <button type="button" class="p-2 btn btn-success" id="attendanceButton">Create Attendance</button>
+        <a type="button" class="p-2 btn btn-info" href="{% url 'view_attendence' %}">View Attendance</a>
+    </div>
+</div>
+
+{% endblock %}
